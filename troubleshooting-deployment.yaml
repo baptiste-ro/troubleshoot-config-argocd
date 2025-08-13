@@ -17,7 +17,7 @@ spec:
         - name: dockerhub-auth
       containers:
         - name: troubleshooting
-          image: baptistero/troubleshoot:001
+          image: baptistero/troubleshoot:002
           ports:
             - containerPort: 3000
           resources:
